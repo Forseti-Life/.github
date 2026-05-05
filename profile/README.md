@@ -1,36 +1,49 @@
 # Forseti-Life
 
-Forseti-Life builds community-managed software for practical internet services: Drupal applications, shared platform modules, and automation for operating them with clearer release flow and governance.
+Forseti-Life is building a Drupal-based platform for community-managed internet services, with a strong emphasis on **Job Hunter**, **institutional management**, **agentic orchestration with LangGraph**, and **automated release / SDLC operations**.
 
-## Start here
+## Current focus
 
-If you are new to the organization, these are the best entry points:
+### Job Hunter
 
-| Repository | What it is |
-| --- | --- |
-| [`forseti.life`](https://github.com/Forseti-Life/forseti.life) | Public platform monorepo for the Forseti Drupal ecosystem |
-| [`copilot-hq`](https://github.com/Forseti-Life/copilot-hq) | Agent orchestration, release flow, dashboards, and governance tooling |
-| [`dungeoncrawler-pf2e`](https://github.com/Forseti-Life/dungeoncrawler-pf2e) | Pathfinder 2E character and campaign management system |
-| [`forseti-shared-modules`](https://github.com/Forseti-Life/forseti-shared-modules) | Reusable Drupal modules shared across products |
-| [`forseti-ai-conversation`](https://github.com/Forseti-Life/forseti-ai-conversation) | Shared AI conversation/chat capability |
-| [`dungeoncrawler-tester`](https://github.com/Forseti-Life/dungeoncrawler-tester) | Testing utilities for DungeonCrawler |
+Our primary product focus is the Job Hunter stack: Drupal application code, shared modules, and supporting testers for AI-assisted job search and community workflows.
 
-## What you will find here
+- [`forseti-job-hunter`](https://github.com/Forseti-Life/forseti-job-hunter) - Job search platform with AI-assisted matching and community features
+- [`forseti.life`](https://github.com/Forseti-Life/forseti.life) - Public platform monorepo where the broader product and shared platform code come together
+- [`forseti-jobhunter-tester`](https://github.com/Forseti-Life/forseti-jobhunter-tester) - Testing utilities for Job Hunter
 
-- **Product code** for Forseti applications and Drupal sites
-- **Shared platform modules** extracted into smaller reusable repositories
-- **Testing and QA tooling** for product verification and release safety
-- **Operational tooling** for release orchestration, observability, and automation
+### Institutional management through agentic orchestration
 
-## Current public status
+We are building institutional management capabilities that work alongside agent-driven operations, observability, and role-based coordination.
 
-The organization is actively publishing and cleaning up repositories for easier public use. Some repositories are already code-bearing packages, while others are early public homes for extracted modules or tooling. Expect continued improvements to packaging, docs, and examples.
+- [`forseti-institutional-management`](https://github.com/Forseti-Life/forseti-institutional-management) - Organization and institution management
+- [`forseti-copilot-agent-tracker`](https://github.com/Forseti-Life/forseti-copilot-agent-tracker) - LangGraph console UI, agent telemetry, and orchestration observability
+- [`drupal-langgraph`](https://github.com/Forseti-Life/drupal-langgraph) - Drupal integration for LangGraph-backed workflows
 
-## How to contribute
+### Automated release management and SDLC
+
+Forseti-Life also publishes the control-plane tooling used to run release gates, QA flow, signoffs, dashboards, and autonomous SDLC execution.
+
+- [`copilot-hq`](https://github.com/Forseti-Life/copilot-hq) - Release orchestration, governance, dashboards, and agent execution runtime
+- [`forseti-cluster`](https://github.com/Forseti-Life/forseti-cluster) - Core platform cluster management and orchestration
+- [`dungeoncrawler-tester`](https://github.com/Forseti-Life/dungeoncrawler-tester) - Product QA tooling for release validation patterns
+
+## How this org is organized
+
+- **Products** - application repositories such as Job Hunter and DungeonCrawler
+- **Shared modules** - reusable Drupal components shared across products
+- **Agentic tooling** - orchestration, telemetry, LangGraph integration, and release automation
+- **Testing repos** - product-specific and shared validation utilities
+
+## Public status
+
+The organization is actively being cleaned up and packaged for easier public use. Some repositories already contain product code, while others are focused public homes for extracted platform modules and tooling.
+
+## Contributing
 
 1. Open an issue in the most relevant repository.
-2. Read that repo's README and contribution guidance before opening a pull request.
-3. Keep changes scoped, documented, and easy to review.
+2. Read that repository's README before opening a pull request.
+3. Keep changes documented, scoped, and easy to review.
 
 Organization-wide guidance:
 
