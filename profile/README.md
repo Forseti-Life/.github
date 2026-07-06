@@ -1,16 +1,24 @@
 # Forseti-Life
 
-Forseti-Life is building a Drupal-based platform for community-managed internet services, with a strong emphasis on **Job Hunter**, **institutional management**, **agentic orchestration with LangGraph**, and **automated release / SDLC operations**.
+Forseti-Life is building Drupal-based, community-managed internet services with two co-primary product systems: **DungeonCrawler (PF2e)** and **Job Hunter**, supported by agentic orchestration and automated SDLC operations.
 
 ## Current focus
 
+### DungeonCrawler system (PF2e)
+
+DungeonCrawler is a living, AI-assisted RPG platform built on PF2e-compatible rules and Drupal runtime services (campaign orchestration, encounter flow, room chat/narration, quest/storyline systems, and deterministic validation contracts).
+
+- [`dungeoncrawler-content`](https://github.com/Forseti-Life/dungeoncrawler-content) - Core DungeonCrawler module and gameplay runtime surfaces
+- [`dungeoncrawler-tester`](https://github.com/Forseti-Life/dungeoncrawler-tester) - DungeonCrawler QA and validation tooling
+- [`forseti.life`](https://github.com/Forseti-Life/forseti.life) - Integrated platform monorepo where DungeonCrawler and shared operational systems ship together
+
 ### Job Hunter
 
-Our primary product focus is the Job Hunter stack: Drupal application code, shared modules, and supporting testers for AI-assisted job search and community workflows.
+Job Hunter is a co-primary platform product for AI-assisted job search and community workflows, with product, module, and testing surfaces aligned to the same release and governance model.
 
 - [`forseti-job-hunter`](https://github.com/Forseti-Life/forseti-job-hunter) - Job search platform with AI-assisted matching and community features
-- [`forseti.life`](https://github.com/Forseti-Life/forseti.life) - Public platform monorepo where the broader product and shared platform code come together
 - [`forseti-jobhunter-tester`](https://github.com/Forseti-Life/forseti-jobhunter-tester) - Testing utilities for Job Hunter
+- [`forseti.life`](https://github.com/Forseti-Life/forseti.life) - Integrated platform monorepo where Job Hunter and shared operational systems ship together
 
 ### Institutional management through agentic orchestration
 
@@ -30,7 +38,7 @@ Forseti-Life also publishes the control-plane tooling used to run release gates,
 
 ## How this org is organized
 
-- **Products** - application repositories such as Job Hunter and DungeonCrawler
+- **Products** - application repositories such as DungeonCrawler and Job Hunter
 - **Shared modules** - reusable Drupal components shared across products
 - **Agentic tooling** - orchestration, telemetry, LangGraph integration, and release automation
 - **Testing repos** - product-specific and shared validation utilities
